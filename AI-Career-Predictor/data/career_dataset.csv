@@ -1,0 +1,25 @@
+skills,interests,personality,career
+"python;sql;statistics;machine learning",Tech,Analytical,Data Scientist
+"python;tensorflow;deep learning;mlops",Tech,Analytical,Machine Learning Engineer
+"excel;sql;data visualization;power bi",Business,Analytical,Data Analyst
+"java;system design;algorithms;spring",Tech,Analytical,Software Engineer
+"javascript;react;ui ux;figma",Design,Creative,Frontend Developer
+"figma;typography;user research;wireframing",Design,Creative,UX Designer
+"seo;content strategy;social media;analytics",Business,Creative,Digital Marketing Specialist
+"sales;negotiation;crm;presentation",Business,Leadership,Sales Manager
+"finance;excel;risk analysis;accounting",Business,Analytical,Financial Analyst
+"project management;agile;scrum;communication",Business,Leadership,Project Manager
+"python;tableau;sql;business intelligence",Business,Analytical,Business Intelligence Analyst
+"aws;docker;kubernetes;ci cd",Tech,Analytical,DevOps Engineer
+"network security;linux;incident response;siem",Tech,Analytical,Cybersecurity Analyst
+"user interviews;prototype testing;figma;information architecture",Design,Creative,Product Designer
+"branding;illustrator;photoshop;visual storytelling",Design,Creative,Graphic Designer
+"leadership;strategy;operations;stakeholder management",Business,Leadership,Operations Manager
+"product strategy;market research;roadmapping;communication",Business,Leadership,Product Manager
+"python;r;statistics;data cleaning",Tech,Analytical,Data Scientist
+"html;css;javascript;accessibility",Design,Creative,Frontend Developer
+"public speaking;coaching;recruitment;people management",Business,Leadership,HR Manager
+"python;sql;ab testing;experimentation",Tech,Analytical,Growth Analyst
+"cloud architecture;terraform;aws;networking",Tech,Leadership,Cloud Architect
+"copywriting;email marketing;analytics;seo",Business,Creative,Content Strategist
+"video editing;motion graphics;storyboarding;adobe premiere",Design,Creative,Multimedia Designer
